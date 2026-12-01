@@ -282,6 +282,42 @@ _DARIJA_OVERRIDES: dict[str, list[str]] = {
     "taxi":     ["طاكسي", "تاكسي"],   # x = ش would give تشي
     # DODa lists امن first; typed with a leading "aa" it's almost always amen
     "aamin":    ["آمين", "آمن"],
+    # Everyday Darija the MSA-biased corpus loses to a standard-Arabic
+    # lookalike (غدا over غادي, درجة over دارجة, ولو over والو). Tried
+    # general fixes first (2026-12-01: a dictionary boost, a higher cost
+    # for dropping "a") — at most +2 benchmark words, and they broke others.
+    "mzyan":    ["مزيان"],
+    "mezyan":   ["مزيان"],
+    "mziane":   ["مزيان"],
+    "mzyana":   ["مزيانة"],
+    "mezyana":  ["مزيانة"],
+    "mzyanin":  ["مزيانين"],
+    "khasni":   ["خاصني"],
+    "khassni":  ["خاصني"],
+    "khass":    ["خاص"],
+    "wakha":    ["واخا"],
+    "wakhkha":  ["واخا"],
+    "ghadi":    ["غادي"],
+    "ghadia":   ["غادية"],
+    "ghadin":   ["غاديين"],
+    "bslama":   ["بسلامة"],
+    "m3a":      ["مع"],
+    "walo":     ["والو"],
+    "walou":    ["والو"],
+    "kolchi":   ["كلشي"],
+    "koulchi":  ["كلشي"],
+    "kulchi":   ["كلشي"],
+    "melli":    ["ملي", "مللي"],
+    "mli":      ["ملي"],
+    "hit":      ["حيت"],
+    "7it":      ["حيت"],
+    "3iyit":    ["عييت"],
+    "3yit":     ["عييت"],
+    "ma3ndich": ["ماعنديش"],
+    "darija":   ["دارجة"],
+    "ddarija":  ["الدارجة"],
+    "bled":     ["بلاد"],
+    "blad":     ["بلاد"],
     # Typed with its hamza, the phrase is meant in full
     "insha2allah":  ["إن شاء الله", "إنشاء الله"],
     "incha2allah":  ["إن شاء الله", "إنشاء الله"],

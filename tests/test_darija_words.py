@@ -19,7 +19,7 @@ sys.path.insert(0, str(Path(__file__).parent.parent / "src"))
 
 from oktoboot import engine
 
-MIN_TOP1 = 0.85  # 2026-10-08: 88% after the ranking rewrite; raise as it improves
+MIN_TOP1 = 0.95  # 2026-12-01: 100% after the Darija overrides (was 88%); raise as it improves
 
 WORDS = """
 salam       سلام
